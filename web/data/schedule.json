@@ -6978,7 +6978,7 @@
   {
     "id": 560649,
     "startTime": "2026-11-23T20:00:00Z",
-    "status": "IN_PLAY",
+    "status": "FINISHED",
     "matchday": 11,
     "competition": "Premier League",
     "competitionCode": "PL",
@@ -6987,13 +6987,13 @@
     "homeTeamTla": "BRE",
     "awayTeam": "Everton",
     "awayTeamTla": "EVE",
-    "homeScore": 3,
+    "homeScore": 4,
     "awayScore": 0,
     "title": "Brentford vs Everton",
     "description": "Matchday 11: Brentford FC vs Everton FC",
-    "isLive": true,
-    "broadcaster": "USA Network / DirecTV Stream / Sling Blue",
-    "broadcastConfirmed": true,
+    "isLive": false,
+    "broadcaster": "Not yet announced",
+    "broadcastConfirmed": false,
     "channel": {
       "number": "174",
       "name": "USA Network East",
@@ -7784,8 +7784,8 @@
     "title": "Liverpool vs Sunderland",
     "description": "Matchday 13: Liverpool FC vs Sunderland AFC",
     "isLive": false,
-    "broadcaster": "Not yet announced",
-    "broadcastConfirmed": false,
+    "broadcaster": "USA Network / Universo / DirecTV Stream / Sling Blue",
+    "broadcastConfirmed": true,
     "channel": {
       "number": "174",
       "name": "USA Network East",
@@ -7798,6 +7798,12 @@
         "name": "USA Network East",
         "category": "National",
         "hasPlayback": true
+      },
+      {
+        "number": "183",
+        "name": "Univision East",
+        "category": "National",
+        "hasPlayback": false
       },
       {
         "number": "181",
@@ -7848,7 +7854,7 @@
     "title": "Hull City vs Nottingham",
     "description": "Matchday 13: Hull City AFC vs Nottingham Forest FC",
     "isLive": false,
-    "broadcaster": "Not yet announced",
+    "broadcaster": "Fubo / Peacock Premium",
     "broadcastConfirmed": false,
     "channel": {
       "number": "174",
@@ -7912,7 +7918,7 @@
     "title": "Chelsea vs Crystal Palace",
     "description": "Matchday 13: Chelsea FC vs Crystal Palace FC",
     "isLive": false,
-    "broadcaster": "Not yet announced",
+    "broadcaster": "Fubo / Peacock Premium",
     "broadcastConfirmed": false,
     "channel": {
       "number": "174",
@@ -7976,7 +7982,7 @@
     "title": "Man City vs Leeds United",
     "description": "Matchday 13: Manchester City FC vs Leeds United FC",
     "isLive": false,
-    "broadcaster": "Not yet announced",
+    "broadcaster": "Fubo / Peacock Premium",
     "broadcastConfirmed": false,
     "channel": {
       "number": "174",
@@ -8040,7 +8046,7 @@
     "title": "Aston Villa vs Everton",
     "description": "Matchday 13: Aston Villa FC vs Everton FC",
     "isLive": false,
-    "broadcaster": "Not yet announced",
+    "broadcaster": "Fubo / DirecTV Stream",
     "broadcastConfirmed": false,
     "channel": {
       "number": "174",
@@ -8104,7 +8110,7 @@
     "title": "Brentford vs Arsenal",
     "description": "Matchday 13: Brentford FC vs Arsenal FC",
     "isLive": false,
-    "broadcaster": "Not yet announced",
+    "broadcaster": "Fubo / Peacock Premium",
     "broadcastConfirmed": false,
     "channel": {
       "number": "174",
@@ -8168,7 +8174,7 @@
     "title": "Newcastle vs Man United",
     "description": "Matchday 13: Newcastle United FC vs Manchester United FC",
     "isLive": false,
-    "broadcaster": "Not yet announced",
+    "broadcaster": "Fubo / Peacock Premium",
     "broadcastConfirmed": false,
     "channel": {
       "number": "174",
@@ -8232,7 +8238,7 @@
     "title": "Bournemouth vs Brighton Hove",
     "description": "Matchday 13: AFC Bournemouth vs Brighton & Hove Albion FC",
     "isLive": false,
-    "broadcaster": "Not yet announced",
+    "broadcaster": "Fubo / Peacock Premium",
     "broadcastConfirmed": false,
     "channel": {
       "number": "174",
@@ -8296,8 +8302,8 @@
     "title": "Tottenham vs Fulham",
     "description": "Matchday 13: Tottenham Hotspur FC vs Fulham FC",
     "isLive": false,
-    "broadcaster": "Not yet announced",
-    "broadcastConfirmed": false,
+    "broadcaster": "USA Network / Universo / DirecTV Stream / Sling Blue",
+    "broadcastConfirmed": true,
     "channel": {
       "number": "174",
       "name": "USA Network East",
@@ -8310,6 +8316,12 @@
         "name": "USA Network East",
         "category": "National",
         "hasPlayback": true
+      },
+      {
+        "number": "183",
+        "name": "Univision East",
+        "category": "National",
+        "hasPlayback": false
       },
       {
         "number": "181",
