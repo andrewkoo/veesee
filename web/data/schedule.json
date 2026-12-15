@@ -8962,7 +8962,7 @@
   {
     "id": 560686,
     "startTime": "2026-12-12T15:00:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 15,
     "competition": "Premier League",
     "competitionCode": "PL",
@@ -8971,8 +8971,8 @@
     "homeTeamTla": "IPS",
     "awayTeam": "Newcastle",
     "awayTeamTla": "NEW",
-    "homeScore": null,
-    "awayScore": null,
+    "homeScore": 0,
+    "awayScore": 3,
     "title": "Ipswich Town vs Newcastle",
     "description": "Matchday 15: Ipswich Town FC vs Newcastle United FC",
     "isLive": false,
@@ -9026,7 +9026,7 @@
   {
     "id": 560690,
     "startTime": "2026-12-12T15:00:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 15,
     "competition": "Premier League",
     "competitionCode": "PL",
@@ -9035,13 +9035,13 @@
     "homeTeamTla": "LIV",
     "awayTeam": "Leeds United",
     "awayTeamTla": "LEE",
-    "homeScore": null,
-    "awayScore": null,
+    "homeScore": 0,
+    "awayScore": 0,
     "title": "Liverpool vs Leeds United",
     "description": "Matchday 15: Liverpool FC vs Leeds United FC",
     "isLive": false,
-    "broadcaster": "USA Network / Telemundo / DirecTV Stream / Sling Blue / Fubo",
-    "broadcastConfirmed": true,
+    "broadcaster": "Not yet announced",
+    "broadcastConfirmed": false,
     "channel": {
       "number": "174",
       "name": "USA Network East",
@@ -9090,7 +9090,7 @@
   {
     "id": 560691,
     "startTime": "2026-12-12T15:00:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 15,
     "competition": "Premier League",
     "competitionCode": "PL",
@@ -9099,12 +9099,12 @@
     "homeTeamTla": "FUL",
     "awayTeam": "Brentford",
     "awayTeamTla": "BRE",
-    "homeScore": null,
-    "awayScore": null,
+    "homeScore": 0,
+    "awayScore": 2,
     "title": "Fulham vs Brentford",
     "description": "Matchday 15: Fulham FC vs Brentford FC",
     "isLive": false,
-    "broadcaster": "Fubo / Peacock Premium",
+    "broadcaster": "Not yet announced",
     "broadcastConfirmed": false,
     "channel": {
       "number": "174",
@@ -9154,7 +9154,7 @@
   {
     "id": 560689,
     "startTime": "2026-12-12T17:30:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 15,
     "competition": "Premier League",
     "competitionCode": "PL",
@@ -9163,13 +9163,13 @@
     "homeTeamTla": "MCI",
     "awayTeam": "Chelsea",
     "awayTeamTla": "CHE",
-    "homeScore": null,
-    "awayScore": null,
+    "homeScore": 3,
+    "awayScore": 3,
     "title": "Man City vs Chelsea",
     "description": "Matchday 15: Manchester City FC vs Chelsea FC",
     "isLive": false,
-    "broadcaster": "NBC / Telemundo / Fubo / DirecTV Stream / Sling Blue / Peacock Premium",
-    "broadcastConfirmed": true,
+    "broadcaster": "Not yet announced",
+    "broadcastConfirmed": false,
     "channel": {
       "number": "174",
       "name": "USA Network East",
@@ -9218,7 +9218,7 @@
   {
     "id": 560682,
     "startTime": "2026-12-13T14:00:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 15,
     "competition": "Premier League",
     "competitionCode": "PL",
@@ -9227,12 +9227,12 @@
     "homeTeamTla": "SUN",
     "awayTeam": "Nottingham",
     "awayTeamTla": "NOT",
-    "homeScore": null,
-    "awayScore": null,
+    "homeScore": 2,
+    "awayScore": 2,
     "title": "Sunderland vs Nottingham",
     "description": "Matchday 15: Sunderland AFC vs Nottingham Forest FC",
     "isLive": false,
-    "broadcaster": "Fubo / Peacock Premium",
+    "broadcaster": "Not yet announced",
     "broadcastConfirmed": false,
     "channel": {
       "number": "174",
@@ -9282,7 +9282,7 @@
   {
     "id": 560685,
     "startTime": "2026-12-13T14:00:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 15,
     "competition": "Premier League",
     "competitionCode": "PL",
@@ -9291,13 +9291,13 @@
     "homeTeamTla": "BHA",
     "awayTeam": "Everton",
     "awayTeamTla": "EVE",
-    "homeScore": null,
-    "awayScore": null,
+    "homeScore": 2,
+    "awayScore": 1,
     "title": "Brighton Hove vs Everton",
     "description": "Matchday 15: Brighton & Hove Albion FC vs Everton FC",
     "isLive": false,
-    "broadcaster": "USA Network / DirecTV Stream / Sling Blue",
-    "broadcastConfirmed": true,
+    "broadcaster": "Not yet announced",
+    "broadcastConfirmed": false,
     "channel": {
       "number": "174",
       "name": "USA Network East",
@@ -9346,7 +9346,7 @@
   {
     "id": 560688,
     "startTime": "2026-12-13T14:00:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 15,
     "competition": "Premier League",
     "competitionCode": "PL",
@@ -9355,12 +9355,12 @@
     "homeTeamTla": "ARS",
     "awayTeam": "Bournemouth",
     "awayTeamTla": "BOU",
-    "homeScore": null,
-    "awayScore": null,
+    "homeScore": 4,
+    "awayScore": 1,
     "title": "Arsenal vs Bournemouth",
     "description": "Matchday 15: Arsenal FC vs AFC Bournemouth",
     "isLive": false,
-    "broadcaster": "Fubo / Peacock Premium",
+    "broadcaster": "Not yet announced",
     "broadcastConfirmed": false,
     "channel": {
       "number": "174",
@@ -9410,7 +9410,7 @@
   {
     "id": 560687,
     "startTime": "2026-12-13T16:30:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 15,
     "competition": "Premier League",
     "competitionCode": "PL",
@@ -9419,13 +9419,13 @@
     "homeTeamTla": "COV",
     "awayTeam": "Aston Villa",
     "awayTeamTla": "AVL",
-    "homeScore": null,
-    "awayScore": null,
+    "homeScore": 0,
+    "awayScore": 6,
     "title": "Coventry City vs Aston Villa",
     "description": "Matchday 15: Coventry City FC vs Aston Villa FC",
     "isLive": false,
-    "broadcaster": "USA Network / Universo / DirecTV Stream / Sling Blue",
-    "broadcastConfirmed": true,
+    "broadcaster": "Not yet announced",
+    "broadcastConfirmed": false,
     "channel": {
       "number": "174",
       "name": "USA Network East",
@@ -9438,12 +9438,6 @@
         "name": "USA Network East",
         "category": "National",
         "hasPlayback": true
-      },
-      {
-        "number": "183",
-        "name": "Univision East",
-        "category": "National",
-        "hasPlayback": false
       },
       {
         "number": "181",
@@ -9480,7 +9474,7 @@
   {
     "id": 560683,
     "startTime": "2026-12-13T19:00:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 15,
     "competition": "Premier League",
     "competitionCode": "PL",
@@ -9489,13 +9483,13 @@
     "homeTeamTla": "CRY",
     "awayTeam": "Man United",
     "awayTeamTla": "MUN",
-    "homeScore": null,
-    "awayScore": null,
+    "homeScore": 2,
+    "awayScore": 1,
     "title": "Crystal Palace vs Man United",
     "description": "Matchday 15: Crystal Palace FC vs Manchester United FC",
     "isLive": false,
-    "broadcaster": "USA Network / DirecTV Stream / Sling Blue",
-    "broadcastConfirmed": true,
+    "broadcaster": "Not yet announced",
+    "broadcastConfirmed": false,
     "channel": {
       "number": "174",
       "name": "USA Network East",
@@ -9544,7 +9538,7 @@
   {
     "id": 560684,
     "startTime": "2026-12-14T20:00:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 15,
     "competition": "Premier League",
     "competitionCode": "PL",
@@ -9553,13 +9547,13 @@
     "homeTeamTla": "HUL",
     "awayTeam": "Tottenham",
     "awayTeamTla": "TOT",
-    "homeScore": null,
-    "awayScore": null,
+    "homeScore": 2,
+    "awayScore": 0,
     "title": "Hull City vs Tottenham",
     "description": "Matchday 15: Hull City AFC vs Tottenham Hotspur FC",
     "isLive": false,
-    "broadcaster": "USA Network / Universo / DirecTV Stream / Sling Blue",
-    "broadcastConfirmed": true,
+    "broadcaster": "Not yet announced",
+    "broadcastConfirmed": false,
     "channel": {
       "number": "174",
       "name": "USA Network East",
@@ -9572,12 +9566,6 @@
         "name": "USA Network East",
         "category": "National",
         "hasPlayback": true
-      },
-      {
-        "number": "183",
-        "name": "Univision East",
-        "category": "National",
-        "hasPlayback": false
       },
       {
         "number": "181",
@@ -9628,8 +9616,8 @@
     "title": "Brentford vs Newcastle",
     "description": "Matchday 16: Brentford FC vs Newcastle United FC",
     "isLive": false,
-    "broadcaster": "Not yet announced",
-    "broadcastConfirmed": false,
+    "broadcaster": "USA Network / Universo / DirecTV Stream / Sling Blue",
+    "broadcastConfirmed": true,
     "channel": {
       "number": "174",
       "name": "USA Network East",
@@ -9642,6 +9630,12 @@
         "name": "USA Network East",
         "category": "National",
         "hasPlayback": true
+      },
+      {
+        "number": "183",
+        "name": "Univision East",
+        "category": "National",
+        "hasPlayback": false
       },
       {
         "number": "181",
@@ -9692,8 +9686,8 @@
     "title": "Leeds United vs Fulham",
     "description": "Matchday 16: Leeds United FC vs Fulham FC",
     "isLive": false,
-    "broadcaster": "Not yet announced",
-    "broadcastConfirmed": false,
+    "broadcaster": "USA Network / Universo / DirecTV Stream / Sling Blue",
+    "broadcastConfirmed": true,
     "channel": {
       "number": "174",
       "name": "USA Network East",
@@ -9706,6 +9700,12 @@
         "name": "USA Network East",
         "category": "National",
         "hasPlayback": true
+      },
+      {
+        "number": "183",
+        "name": "Univision East",
+        "category": "National",
+        "hasPlayback": false
       },
       {
         "number": "181",
@@ -9756,7 +9756,7 @@
     "title": "Man City vs Hull City",
     "description": "Matchday 16: Manchester City FC vs Hull City AFC",
     "isLive": false,
-    "broadcaster": "Not yet announced",
+    "broadcaster": "Fubo / Peacock Premium",
     "broadcastConfirmed": false,
     "channel": {
       "number": "174",
@@ -9820,7 +9820,7 @@
     "title": "Bournemouth vs Coventry City",
     "description": "Matchday 16: AFC Bournemouth vs Coventry City FC",
     "isLive": false,
-    "broadcaster": "Not yet announced",
+    "broadcaster": "Fubo / Peacock Premium",
     "broadcastConfirmed": false,
     "channel": {
       "number": "174",
@@ -9884,8 +9884,8 @@
     "title": "Liverpool vs Tottenham",
     "description": "Matchday 16: Liverpool FC vs Tottenham Hotspur FC",
     "isLive": false,
-    "broadcaster": "Not yet announced",
-    "broadcastConfirmed": false,
+    "broadcaster": "NBC / Telemundo / Fubo / DirecTV Stream / Sling Blue / Peacock Premium",
+    "broadcastConfirmed": true,
     "channel": {
       "number": "174",
       "name": "USA Network East",
@@ -10012,7 +10012,7 @@
     "title": "Nottingham vs Everton",
     "description": "Matchday 16: Nottingham Forest FC vs Everton FC",
     "isLive": false,
-    "broadcaster": "Not yet announced",
+    "broadcaster": "Fubo / Peacock Premium",
     "broadcastConfirmed": false,
     "channel": {
       "number": "174",
@@ -10076,7 +10076,7 @@
     "title": "Sunderland vs Crystal Palace",
     "description": "Matchday 16: Sunderland AFC vs Crystal Palace FC",
     "isLive": false,
-    "broadcaster": "Not yet announced",
+    "broadcaster": "Fubo / Peacock Premium",
     "broadcastConfirmed": false,
     "channel": {
       "number": "174",
@@ -10140,8 +10140,8 @@
     "title": "Arsenal vs Man United",
     "description": "Matchday 16: Arsenal FC vs Manchester United FC",
     "isLive": false,
-    "broadcaster": "Not yet announced",
-    "broadcastConfirmed": false,
+    "broadcaster": "NBC / Telemundo / Fubo / DirecTV Stream / Sling Blue / Peacock Premium",
+    "broadcastConfirmed": true,
     "channel": {
       "number": "174",
       "name": "USA Network East",
@@ -10204,8 +10204,8 @@
     "title": "Chelsea vs Aston Villa",
     "description": "Matchday 16: Chelsea FC vs Aston Villa FC",
     "isLive": false,
-    "broadcaster": "Not yet announced",
-    "broadcastConfirmed": false,
+    "broadcaster": "USA Network / Universo / DirecTV Stream / Sling Blue",
+    "broadcastConfirmed": true,
     "channel": {
       "number": "174",
       "name": "USA Network East",
@@ -10218,6 +10218,12 @@
         "name": "USA Network East",
         "category": "National",
         "hasPlayback": true
+      },
+      {
+        "number": "183",
+        "name": "Univision East",
+        "category": "National",
+        "hasPlayback": false
       },
       {
         "number": "181",
@@ -10268,8 +10274,8 @@
     "title": "Aston Villa vs Leeds United",
     "description": "Matchday 17: Aston Villa FC vs Leeds United FC",
     "isLive": false,
-    "broadcaster": "Not yet announced",
-    "broadcastConfirmed": false,
+    "broadcaster": "USA Network / Universo / DirecTV Stream / Sling Blue",
+    "broadcastConfirmed": true,
     "channel": {
       "number": "174",
       "name": "USA Network East",
@@ -10282,6 +10288,12 @@
         "name": "USA Network East",
         "category": "National",
         "hasPlayback": true
+      },
+      {
+        "number": "183",
+        "name": "Univision East",
+        "category": "National",
+        "hasPlayback": false
       },
       {
         "number": "181",
@@ -10332,8 +10344,8 @@
     "title": "Everton vs Sunderland",
     "description": "Matchday 17: Everton FC vs Sunderland AFC",
     "isLive": false,
-    "broadcaster": "Not yet announced",
-    "broadcastConfirmed": false,
+    "broadcaster": "USA Network / Universo / DirecTV Stream / Sling Blue",
+    "broadcastConfirmed": true,
     "channel": {
       "number": "174",
       "name": "USA Network East",
@@ -10346,6 +10358,12 @@
         "name": "USA Network East",
         "category": "National",
         "hasPlayback": true
+      },
+      {
+        "number": "183",
+        "name": "Univision East",
+        "category": "National",
+        "hasPlayback": false
       },
       {
         "number": "181",
@@ -10396,7 +10414,7 @@
     "title": "Fulham vs Brighton Hove",
     "description": "Matchday 17: Fulham FC vs Brighton & Hove Albion FC",
     "isLive": false,
-    "broadcaster": "Not yet announced",
+    "broadcaster": "Fubo / Peacock Premium",
     "broadcastConfirmed": false,
     "channel": {
       "number": "174",
@@ -10460,7 +10478,7 @@
     "title": "Tottenham vs Bournemouth",
     "description": "Matchday 17: Tottenham Hotspur FC vs AFC Bournemouth",
     "isLive": false,
-    "broadcaster": "Not yet announced",
+    "broadcaster": "Fubo / Peacock Premium",
     "broadcastConfirmed": false,
     "channel": {
       "number": "174",
@@ -10588,8 +10606,8 @@
     "title": "Hull City vs Liverpool",
     "description": "Matchday 17: Hull City AFC vs Liverpool FC",
     "isLive": false,
-    "broadcaster": "Not yet announced",
-    "broadcastConfirmed": false,
+    "broadcaster": "NBC / Telemundo / Fubo / DirecTV Stream / Sling Blue / Peacock Premium",
+    "broadcastConfirmed": true,
     "channel": {
       "number": "174",
       "name": "USA Network East",
@@ -10652,8 +10670,8 @@
     "title": "Newcastle vs Man City",
     "description": "Matchday 17: Newcastle United FC vs Manchester City FC",
     "isLive": false,
-    "broadcaster": "Not yet announced",
-    "broadcastConfirmed": false,
+    "broadcaster": "NBC / Telemundo / Fubo / DirecTV Stream / Sling Blue / Peacock Premium",
+    "broadcastConfirmed": true,
     "channel": {
       "number": "174",
       "name": "USA Network East",
@@ -10716,8 +10734,8 @@
     "title": "Coventry City vs Chelsea",
     "description": "Matchday 17: Coventry City FC vs Chelsea FC",
     "isLive": false,
-    "broadcaster": "Not yet announced",
-    "broadcastConfirmed": false,
+    "broadcaster": "USA Network / Telemundo / DirecTV Stream / Sling Blue / Fubo",
+    "broadcastConfirmed": true,
     "channel": {
       "number": "174",
       "name": "USA Network East",
@@ -10780,8 +10798,8 @@
     "title": "Man United vs Nottingham",
     "description": "Matchday 17: Manchester United FC vs Nottingham Forest FC",
     "isLive": false,
-    "broadcaster": "Not yet announced",
-    "broadcastConfirmed": false,
+    "broadcaster": "USA Network / Telemundo / DirecTV Stream / Sling Blue / Fubo",
+    "broadcastConfirmed": true,
     "channel": {
       "number": "174",
       "name": "USA Network East",
@@ -10844,8 +10862,8 @@
     "title": "Crystal Palace vs Arsenal",
     "description": "Matchday 17: Crystal Palace FC vs Arsenal FC",
     "isLive": false,
-    "broadcaster": "Not yet announced",
-    "broadcastConfirmed": false,
+    "broadcaster": "NBC / Telemundo / Fubo / DirecTV Stream / Sling Blue / Peacock Premium",
+    "broadcastConfirmed": true,
     "channel": {
       "number": "174",
       "name": "USA Network East",
@@ -10908,7 +10926,7 @@
     "title": "Hull City vs Leeds United",
     "description": "Matchday 18: Hull City AFC vs Leeds United FC",
     "isLive": false,
-    "broadcaster": "Not yet announced",
+    "broadcaster": "Peacock",
     "broadcastConfirmed": false,
     "channel": {
       "number": "174",
@@ -10972,7 +10990,7 @@
     "title": "Tottenham vs Brighton Hove",
     "description": "Matchday 18: Tottenham Hotspur FC vs Brighton & Hove Albion FC",
     "isLive": false,
-    "broadcaster": "Not yet announced",
+    "broadcaster": "Peacock",
     "broadcastConfirmed": false,
     "channel": {
       "number": "174",
@@ -11036,8 +11054,8 @@
     "title": "Everton vs Man City",
     "description": "Matchday 18: Everton FC vs Manchester City FC",
     "isLive": false,
-    "broadcaster": "Not yet announced",
-    "broadcastConfirmed": false,
+    "broadcaster": "USA Network",
+    "broadcastConfirmed": true,
     "channel": {
       "number": "174",
       "name": "USA Network East",
@@ -11100,7 +11118,7 @@
     "title": "Fulham vs Arsenal",
     "description": "Matchday 18: Fulham FC vs Arsenal FC",
     "isLive": false,
-    "broadcaster": "Not yet announced",
+    "broadcaster": "Peacock",
     "broadcastConfirmed": false,
     "channel": {
       "number": "174",
@@ -11164,7 +11182,7 @@
     "title": "Coventry City vs Brentford",
     "description": "Matchday 18: Coventry City FC vs Brentford FC",
     "isLive": false,
-    "broadcaster": "Not yet announced",
+    "broadcaster": "Peacock",
     "broadcastConfirmed": false,
     "channel": {
       "number": "174",
@@ -11228,7 +11246,7 @@
     "title": "Newcastle vs Nottingham",
     "description": "Matchday 18: Newcastle United FC vs Nottingham Forest FC",
     "isLive": false,
-    "broadcaster": "Not yet announced",
+    "broadcaster": "Peacock",
     "broadcastConfirmed": false,
     "channel": {
       "number": "174",
@@ -11292,7 +11310,7 @@
     "title": "Man United vs Sunderland",
     "description": "Matchday 18: Manchester United FC vs Sunderland AFC",
     "isLive": false,
-    "broadcaster": "Not yet announced",
+    "broadcaster": "Peacock",
     "broadcastConfirmed": false,
     "channel": {
       "number": "174",
@@ -11356,7 +11374,7 @@
     "title": "Crystal Palace vs Bournemouth",
     "description": "Matchday 18: Crystal Palace FC vs AFC Bournemouth",
     "isLive": false,
-    "broadcaster": "Not yet announced",
+    "broadcaster": "Peacock",
     "broadcastConfirmed": false,
     "channel": {
       "number": "174",
@@ -11420,8 +11438,8 @@
     "title": "Aston Villa vs Liverpool",
     "description": "Matchday 18: Aston Villa FC vs Liverpool FC",
     "isLive": false,
-    "broadcaster": "Not yet announced",
-    "broadcastConfirmed": false,
+    "broadcaster": "USA Network",
+    "broadcastConfirmed": true,
     "channel": {
       "number": "174",
       "name": "USA Network East",
